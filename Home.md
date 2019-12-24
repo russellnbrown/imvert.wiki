@@ -18,7 +18,7 @@ It has been written in C# using WPF and NetCore 3.1
 
 # Where can I get it ?
 
-You can either download & compile from <a href="https://github.com/russellnbrown/imvert">source</a> or just use the precompiled binary
+You can either download & compile from <a href="https://github.com/russellnbrown/imvert">source</a> or just use the precompiled <a href="https://github.com/russellnbrown/imvert/blob/master/imvert/binaries/imvert.zip">binary</a>
 
 
 
