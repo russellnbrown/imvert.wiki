@@ -2,7 +2,11 @@
 
 ## What is it?
 
-ImVert is a simple windows application that allows you to perform bulk editing on a set of images. Images can be:-
+ImVert is a simple windows application that allows you to perform bulk editing on a set of images. 
+
+![ScreenShot](https://github.com/russellnbrown/imvert/blob/master/imvert/screenshots/imvert_screen.png)
+
+Images can be:-
 
 * ReSized - Specify the max length of an axis any any image exceeding this will be shrunk to fit whilst still maintaining aspect ratio
 * ReFormat - Specify the output format for an image. Any image not already in this format will be converted to the new format
@@ -12,5 +16,11 @@ ImVert is a simple windows application that allows you to perform bulk editing o
 
 It has been written in C# using WPF and NetCore 3.1 
 
+# Where can I get it ?
 
-![ScreenShot](https://github.com/russellnbrown/imvert/blob/master/imvert/screenshots/imvert_screen.png)
+You can either download & compile from <a href="https://github.com/russellnbrown/imvert">source</a> or just use the precompiled binary
+
+
+
+
+
