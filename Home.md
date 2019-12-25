@@ -25,9 +25,23 @@ Then click the 'Process' button.
 
 It has been written in C# using WPF and NetCore 3.1 
 
-# Where can I get it ?
+## Where can I get it ?
 
 You can either download & compile from <a href="https://github.com/russellnbrown/imvert">source</a> or just use the precompiled <a href="https://github.com/russellnbrown/imvert/blob/master/imvert/binaries/imvert.zip">binary</a>
+
+## Building from source.
+
+The source was developed using Visual Studio 2019/C#/WPF. 
+Originally this was a normal .NET Framework App but at some point I decided to convert it into a NetCore application. As a consequence of this, 2 changes needed to be made:
+
+1. The 'BrowseForFolder' Dialog.
+
+For some reason there is no WPF equivalent of this dialog. Originally it was imported from System.Windows.Forms, a simple 'using' in .NET Framework. Under NetCore this would have required adding a new package. Rather than adding a new package to support an old framework, I decided to add the Ookii WPF NetCORE package which has it own implementation specifically for WPF.
+
+2. 'Image' processing.
+
+This required adding the System.Drawing.Common package which supports System.Drawing.Common
+
 
 
 
